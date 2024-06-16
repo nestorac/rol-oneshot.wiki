@@ -1,0 +1,1 @@
+Un manual de rol para oneshot que vaya a lo básico (diversión, narración, interpretación, tensión, coherencia) y conecte con reglamentos conocidos (D&D, Pathfinder...).
